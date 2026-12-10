@@ -9,6 +9,7 @@ export default defineConfig({
   integrations: [
     casoonPages({
       name: 'rechenkiste',
+      casoon: { path: '/schulsoftware/', label: 'Schulsoftware' },
       description:
         'Math practice app for primary school, grades 1 to 5. A demo of the AHA stack (Astro, htmx, Alpine.js) and @casoon/fragment-renderer.',
       tagline: 'Math practice for primary school',
