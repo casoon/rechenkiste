@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       # The site is independent of the app: it only reads docs/, CHANGELOG.md and
       # site/public/screens. The root package.json pins pnpm 9 for the app, so the
