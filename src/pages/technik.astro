@@ -280,7 +280,7 @@ if (!result.isCorrect) {
                     <a
                         href={link.href}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel={link.href.includes("casoon.de") ? "noopener" : "noopener noreferrer"}
                         class="inline-flex min-h-11 items-center rounded-[10px] border border-line bg-paper px-4 py-3 text-[15px] font-semibold text-ink transition-colors hover:border-mark"
                     >
                         {link.label}
